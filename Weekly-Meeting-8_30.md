@@ -1,4 +1,4 @@
-# Weekly Meeting 8/30
+# Sprint 0 Week 1
 ## Agenda
 * Project Name
 * Development Cycle

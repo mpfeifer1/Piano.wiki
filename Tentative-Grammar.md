@@ -1,6 +1,6 @@
 Regular expression syntax is very wrong, this is very tentative and I'll be doing a lot of revisions.
 -Nathan
-
+``
 Grammar:
 
 Rest = --
@@ -20,3 +20,4 @@ Tuple = \{"Tuple" [1-9][0-9]*:(Tie|Chord|Rest)+\}
 Measure = \{"Measure" [1-9][0-9]*:(1|2|4|8|16|32|64|128|256|512):\{((Tuple|Tie|Chord|Rest):(1|2|4|8|16|32|64|128|256|512):(1|2|4|8|16|32|64|128|256|512):[1-9][0-9]*)*\}:Tempo\} // Beats per measure:division that gets the beat:((Technically optional, assumed Rest if not given)Note structure:Division length:Starting division(i.e. starts on an 8th note):Number of starting division(i.e. starts on 3rd 8th note from start of measure)):Tempo
 
 Phrase = \{"Phrase" ((t(:(Measure|Rest|Phrase))*(:(Measure|Rest|Phrase))*)|f)(:\{(Measure|Rest|Phrase))+\}\} // Specify if repeated, if repeated give optional 1st and 2nd endings. Doesn't cover repeats that don't start on measure line.
+``

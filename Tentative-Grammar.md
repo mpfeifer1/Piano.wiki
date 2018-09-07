@@ -23,7 +23,7 @@ Phrase = \{"Phrase" ((t(:(Measure|Rest|Phrase))*(:(Measure|Rest|Phrase))*)|f)(:\
 ```
 
 
-Following is a theoretical example with a few ideas of how the language should look for a basic song (Mary Has a Little Lamb in this case). The current grammar does not yet match this example.
+Following is a theoretical example with a few ideas of how the language should look for a basic song (Mary Has a Little Lamb in this case, https://makingmusicfun.net/pdf/sheet_music/mary-had-a-little-lamb-piano.pdf). The current grammar does not yet match this example.
 
 ```
 #This is a comment

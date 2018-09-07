@@ -27,10 +27,10 @@ Following is a theoretical example with a few ideas of how the language should l
 
 ```
 #This is a comment
-Phrase 
+Phrase 100 # Default tempo in BPM
     #Idea 1
-    Measure 4:4
-        Chord 8:3:1
+    Measure 4:4 # Time signature 4 beats per measure : 1/4 note gets beat
+        Chord 8:3:1 # Division (think 8th note): length in division (3 8th notes) : starting division (1st 8th note of measure)
             Pitch E5 piano
         end
         Chord 4:1:1

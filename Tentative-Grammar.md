@@ -21,3 +21,123 @@ Measure = \{"Measure" [1-9][0-9]*:(1|2|4|8|16|32|64|128|256|512):\{((Tuple|Tie|C
 
 Phrase = \{"Phrase" ((t(:(Measure|Rest|Phrase))*(:(Measure|Rest|Phrase))*)|f)(:\{(Measure|Rest|Phrase))+\}\} // Specify if repeated, if repeated give optional 1st and 2nd endings. Doesn't cover repeats that don't start on measure line.
 ```
+
+
+Following is a theoretical example with a few ideas of how the language should look for a basic song (Mary Has a Little Lamb in this case). The current grammar does not yet match this example.
+
+```
+#This is a comment
+Phrase 
+    #Idea 1
+    Measure 4:4
+        Chord 8:3:1
+            Pitch E5 piano
+        end
+        Chord 4:1:1
+            Pitch C4 piano
+        end
+        Chord 8:1:4
+            Pitch D5 piano
+        end
+        Chord 4:1:3
+            Pitch C5 piano
+            Pitch G4 piano
+            Pitch E4 piano
+        end
+        Chord 4:1:4
+            Pitch D5 piano
+        end
+    end
+    
+    #Idea 2
+    Measure 4:4
+        Chord 4 1 1 piano
+            Pitch E5
+            Pitch C4
+        Chord 4 1 2 piano
+            Pitch E5
+        Chord 4:1:3 piano
+            Pitch G4
+            Pitch E4
+        Chord 2:1:2 piano
+            Pitch E5
+         
+    #Idea 3
+    Measure 4:4
+        Chord 4:1:1 piano
+            D5
+            B3
+        Chord 4:1:2 piano
+            D5
+        Chord 4:1:3 piano
+            #This will probably be dissonant
+            G4
+            F4
+        Chord 2:1:2 piano
+            D5
+            
+    #Etc.
+    Measure 4:4
+        Chord 4:1:1
+            Pitch E5 piano
+            Pitch C4 piano
+        Chord 4:1:2
+            Pitch G5 piano
+        Chord 4:1:3
+            Pitch G4 piano
+            Pitch E4 piano
+        Chord 2:1:2
+            Pitch G5 piano
+            
+    Measure 4:4
+        Chord 8:3:1
+            Pitch E5 piano
+        Chord 4:1:1
+            Pitch C4 piano
+        Chord 8:1:4
+            Pitch D5 piano
+        Chord 4:1:3
+            Pitch C5 piano
+            Pitch G4 piano
+            Pitch E4 piano
+        Chord 4:1:4
+            Pitch D5 piano
+            
+    Measure 4:4 
+        Chord 4:1:1
+            Pitch E5 piano
+            Pitch C4 piano
+        Chord 4:1:2
+            Pitch E5 piano
+        Chord 4:1:3
+            Pitch E5 piano
+            Pitch G4 piano
+            Pitch E4 piano
+        Chord 4:1:4
+            Pitch E5 piano
+            
+    Measure 4:4
+        Chord 4:1:1
+            Pitch D5 piano
+            Pitch B3 piano
+        Chord 4:1:2
+            Pitch D5 piano
+        Chord 4:1:3
+            Pitch E5 piano
+            Pitch G4 piano
+            Pitch F4 piano
+        Chord 4:1:4
+            Pitch D5 piano
+            
+    Measure 4:4
+        Chord 1:1:1
+            Pitch C5 piano
+        Chord 4:1:1
+            Pitch C4 piano
+        Chord 4:1:2
+            Pitch G4 piano
+            Pitch E4 piano
+        Chord 4:1:3
+            Pitch G4 piano
+            Pitch E4 piano
+```

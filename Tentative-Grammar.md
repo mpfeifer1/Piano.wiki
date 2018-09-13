@@ -14,7 +14,7 @@ grammar    = { phrase , NEWLINE } ;
 ```
 
 
-Following is a theoretical example with a few ideas of how the language should look for a basic song (Mary Has a Little Lamb in this case, https://makingmusicfun.net/pdf/sheet_music/mary-had-a-little-lamb-piano.pdf). The current grammar does not yet match this example.
+Following is a theoretical example with a few ideas of how the language should look for a basic song (Mary Had a Little Lamb in this case, https://makingmusicfun.net/pdf/sheet_music/mary-had-a-little-lamb-piano.pdf).
 
 ```
 #This is a comment

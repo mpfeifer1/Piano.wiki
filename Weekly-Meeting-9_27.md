@@ -39,7 +39,7 @@ Measure {
 ## Task Assignment
 - Nathan & Isaac will work on the grammar
 - Hannah will write out the entirety of twinkle twinkle with thorough documentation & time
-- Isaac will work with me to produce a midi file for testing
+- Isaac will work with Hannah to produce a midi file for testing
 - Evan will work on compilation flags
 
 ## Coding Party
